@@ -1,0 +1,11 @@
+<resources>
+  <color name="splashscreen_background">#ECEAF6</color>
+  <color name="iconBackground">#ECEAF6</color>
+  <color name="colorPrimary">#023c69</color>
+  <color name="activityBackground">#ECEAF6</color>
+  <color name="expoCropToolbarColor">#16122E</color>
+  <color name="expoCropToolbarIconColor">#EDEBFF</color>
+  <color name="expoCropToolbarActionTextColor">#D6FF3D</color>
+  <color name="expoCropBackButtonIconColor">#EDEBFF</color>
+  <color name="expoCropBackgroundColor">#ECEAF6</color>
+</resources>

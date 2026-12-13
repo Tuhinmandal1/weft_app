@@ -127,6 +127,7 @@ function imageType(buf) {
 const routes = [];
 const route = (method, pattern, handler) => routes.push({ method, re: new RegExp('^' + pattern + '$'), handler });
 
+route('GET', '/', async () => ({ ok: true, service: 'weft', testMode: sms.testMode }));
 route('GET', '/health', async () => ({ ok: true, testMode: sms.testMode }));
 
 // Step 1 of sign up or log in: send a code.

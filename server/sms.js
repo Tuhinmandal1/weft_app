@@ -4,9 +4,10 @@ const sid = process.env.TWILIO_ACCOUNT_SID;
 const auth = process.env.TWILIO_AUTH_TOKEN;
 const from = process.env.TWILIO_FROM;
 const live = !!(sid && auth && from);
+const allowTestMode = process.env.ALLOW_TEST_MODE === '1' || process.env.ALLOW_TEST_MODE === 'true';
 
-if (!live && process.env.NODE_ENV === 'production') {
-  console.error('Refusing to start in production without an SMS provider (set the TWILIO_* values).');
+if (!live && process.env.NODE_ENV === 'production' && !allowTestMode) {
+  console.error('Refusing to start in production without an SMS provider (set the TWILIO_* values or ALLOW_TEST_MODE=true).');
   process.exit(1);
 }
 

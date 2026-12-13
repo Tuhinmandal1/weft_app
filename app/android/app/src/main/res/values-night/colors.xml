@@ -1,0 +1,7 @@
+<resources>
+  <color name="expoCropToolbarColor">#0C0A1C</color>
+  <color name="expoCropToolbarIconColor">#EDEBFF</color>
+  <color name="expoCropToolbarActionTextColor">#D6FF3D</color>
+  <color name="expoCropBackButtonIconColor">#EDEBFF</color>
+  <color name="expoCropBackgroundColor">#14112A</color>
+</resources>
