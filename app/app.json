@@ -1,0 +1,77 @@
+{
+  "expo": {
+    "name": "Weft",
+    "slug": "weft",
+    "scheme": "weft",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "backgroundColor": "#ECEAF6",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.weft.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Weft uses the camera only to scan the QR code on your other phone.",
+        "NSPhotoLibraryUsageDescription": "Weft needs your photos so you can choose a profile picture."
+      }
+    },
+    "android": {
+      "package": "com.weft.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#ECEAF6",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "CAMERA"
+      ],
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "./plugins/withAndroidApkConfig",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Weft uses the camera only to scan the QR code on your other phone.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Weft needs your photos so you can choose a profile picture.",
+          "microphonePermission": false,
+          "colors": {
+            "cropToolbarColor": "#16122E",
+            "cropToolbarIconColor": "#EDEBFF",
+            "cropToolbarActionTextColor": "#D6FF3D",
+            "cropBackButtonIconColor": "#EDEBFF",
+            "cropBackgroundColor": "#ECEAF6"
+          },
+          "dark": {
+            "colors": {
+              "cropToolbarColor": "#0C0A1C",
+              "cropToolbarIconColor": "#EDEBFF",
+              "cropToolbarActionTextColor": "#D6FF3D",
+              "cropBackButtonIconColor": "#EDEBFF",
+              "cropBackgroundColor": "#14112A"
+            }
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "backgroundColor": "#ECEAF6",
+          "imageWidth": 220
+        }
+      ]
+    ]
+  }
+}
